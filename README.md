@@ -30,7 +30,7 @@ I enjoy creating digital experiences that are not only functional, but also aest
 - 🎨 **Interest:** Web Design, Digital Art & Creative Technology
 - 📊 **Also Enjoy:** Microsoft Excel & Data Management
 - 🚀 **Current Project:** Auto Fan Cooling System berbasis Arduino Uno
-- **BA:** GGSN Academy Ambassador
+- 🖊️ **BA:** GGSN Academy Ambassador
 
 ---
 
